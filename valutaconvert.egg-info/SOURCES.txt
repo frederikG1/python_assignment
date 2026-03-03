@@ -1,0 +1,7 @@
+README.md
+pyproject.toml
+valutaconvert.py
+valutaconvert.egg-info/PKG-INFO
+valutaconvert.egg-info/SOURCES.txt
+valutaconvert.egg-info/dependency_links.txt
+valutaconvert.egg-info/top_level.txt
